@@ -1,3 +1,3 @@
 Welcome to the sample3 wiki!
-management nagare
-engineering
+management college
+engineering college
